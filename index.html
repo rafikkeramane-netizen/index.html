@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lycée Mohamed Bjaoui 1</title><style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    background: rgba(255,255,255,0.05);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.container {
+    padding: 40px;
+}
+
+.section {
+    margin-bottom: 50px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    background: rgba(56,189,248,0.2);
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.3);
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background: #38bdf8;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0ea5e9;
+}
+</style></head><body><header>
+    <h1>Lycée Mohamed Bjaoui 1</h1>
+    <p>Bienvenue sur le site officiel</p>
+</header><nav>
+    <a href="#">Accueil</a>
+    <a href="#branches">Branches</a>
+    <a href="#contact">Contact</a>
+</nav><div class="container"><div class="section">
+    <h2>Présentation</h2>
+    <p>Notre lycée offre une éducation de qualité avec plusieurs filières adaptées aux élèves.</p>
+</div>
+
+<div class="section" id="branches">
+    <h2>Choisir votre branche</h2>
+    <div class="cards">
+        <div class="card" onclick="showBranch('science')">
+            <h3>Sciences</h3>
+            <p>Math, physique, SVT</p>
+        </div>
+
+        <div class="card" onclick="showBranch('lettre')">
+            <h3>Lettres</h3>
+            <p>Langues et littérature</p>
+        </div>
+
+        <div class="card" onclick="showBranch('gestion')">
+            <h3>Gestion</h3>
+            <p>Économie et commerce</p>
+        </div>
+
+        <div class="card" onclick="showBranch('tech')">
+            <h3>Technologie</h3>
+            <p>Informatique et technique</p>
+        </div>
+    </div>
+</div>
+
+<div id="science" class="section hidden">
+    <h2>Branche Sciences</h2>
+    <p>Orientation vers les études scientifiques avancées.</p>
+    <button onclick="hideAll()">Retour</button>
+</div>
+
+<div id="lettre" class="section hidden">
+    <h2>Branche Lettres</h2>
+    <p>Focus sur langues, philosophie et littérature.</p>
+    <button onclick="hideAll()">Retour</button>
+</div>
+
+<div id="gestion" class="section hidden">
+    <h2>Branche Gestion</h2>
+    <p>Formation en économie et gestion d'entreprise.</p>
+    <button onclick="hideAll()">Retour</button>
+</div>
+
+<div id="tech" class="section hidden">
+    <h2>Branche Technologie</h2>
+    <p>Développement des compétences techniques et numériques.</p>
+    <button onclick="hideAll()">Retour</button>
+</div>
+
+<div class="section" id="contact">
+    <h2>Contact</h2>
+    <p>Email : contact@lycee-bjaoui.dz</p>
+    <p>Téléphone : 000000000</p>
+</div>
+
+</div><footer>
+    <p>© 2026 Lycée Mohamed Bjaoui 1</p>
+</footer><script>
+function showBranch
